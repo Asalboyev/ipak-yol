@@ -59,6 +59,8 @@ export default function RootLayout({
                 </a>
               </div>
           </div>
+
+          <p className="text-[14px] leading-[20px] text-[#45556C] mt-4">© 1990–2025 «Ipak Yo’li»</p>
         </div>
       </body>
     </html>
