@@ -1,103 +1,71 @@
-import Image from "next/image";
+import Banner from '@/components/banner'
+import React from 'react'
 
-export default function Home() {
+const images = [
+  "/1.1.jpg",
+  "/1.2.jpg",
+  "/1.3.jpg",
+  "/1.4.jpg",
+]
+
+const Page = () => {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <div className='w-full pb-8'>
+      <div className='w-full h-[80px] flex justify-center items-center'>
+        <img src="/logo.png" alt="Logo" />
+      </div>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+      <div className='2xl:w-[1440px] lg:w-[90%] md:w-[90%] w-[90%] mx-auto flex flex-col lg:gap-[80px] gap-6'>
+        <div className='rounded-[24px] bg-white p-4 h-full'>
+          <div className='w-full'>
+            <Banner images={images} />
+          </div>
+          <div className='mt-4'>
+            <p className='text-[16px] leading-[24px] text-[#62748E]'>Mahramov Azizbek Gulomjonovichga tegishli turar joy uyi</p>
+            <h2 className='text-[24px] leading-[32px] text-[#0F172B] mt-2 font-semibold'>YATT Musayeva Sarvinoz Sobirjon qizi
+Farg‘ona filiali</h2>
+            <div className="w-full h-[1px] bg-[#E2E8F0] mt-[24px] mb-6"></div>
+            <div className='flex flex-col gap-4'>
+              <div className='flex justify-between'>
+                <p className='text-[16px] leading-[24px] text-[#62748E]'>Joylashgan hudud</p>
+                <p className='text-[#0F172B] text-[16px] leading-[24px]'>Farg’ona viloyati</p>
+              </div>
+              <div className='flex justify-between'>
+                <p className='text-[16px] leading-[24px] text-[#62748E]'>Umumiy maydon</p>
+                <p className='text-[#0F172B] text-[16px] leading-[24px]'>177,52 kv.m</p>
+              </div>
+              <div className='flex justify-between'>
+                <p className='text-[16px] leading-[24px] text-[#62748E]'>Yer maydoni</p>
+                <p className='text-[#0F172B] text-[16px] leading-[24px]'>600,00 kv.m</p>
+              </div>
+            </div>
+
+            <div className="w-full h-[1px] bg-[#E2E8F0] mt-[24px] mb-6"></div>
+
+            <div className='grid grid-cols-2 mt-6'>
+              <div className='border-r border-[#E2E8F0]'>
+                <p className='text-[16px] leading-[24px] text-[#62748E]'>Balans qiymati</p>
+                <p className='text-[16px] leading-[24px] text-[#0F172B] mt-[4px]'>281,25 mln so‘m</p>
+              </div>
+              <div className='pl-6    '>
+                <p className='text-[16px] leading-[24px] text-[#62748E]'>Sotuv qiymati</p>
+                <p className='text-[16px] leading-[24px] text-[#0F172B] mt-[4px]'>315 mln so‘m</p>
+              </div>
+            </div>
+
+            <div className='bg-[#F5F5F7] w-full rounded-[16px] flex justify-between items-center gap-4 p-4 mt-6'>
+              <h2 className=''>Farg‘ona viloyati, Uchko‘prik tumani, Oqsuv MFY, Imomboki ko‘chasi, 55-uy</h2>
+              <div className='w-[48px] min-w-[48px] h-[48px] rounded-[12px] bg-[#00C16A] flex justify-center items-center'>
+                <img src="/location.png" alt="loc" />
+              </div>
+            </div>
+
+            <p className='text-[16px] leading-[24px] text-[#90A1B9] mt-6'>Balansga qabul qilingan sana: 2025-yil mart</p>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+      </div>
     </div>
-  );
+  )
 }
+
+export default Page

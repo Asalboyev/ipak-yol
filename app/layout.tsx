@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Inter } from "next/font/google";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -9,6 +9,11 @@ const geistSans = Geist({
 
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
+  subsets: ["latin"],
+});
+
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
 });
 
@@ -25,9 +30,36 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${inter.className} antialiased bg-[#F5F5F7] min-h-[100vh] flex flex-col justify-between`}
       >
         {children}
+
+        <div className="w-full bg-white p-6">
+          <div className="grid grid-cols-2 gap-4">
+            <div>
+              <p className="text-[14px] leading-[20px] text-[#45556C]">Elektron pochta</p>
+              <p className="text-[14px] leading-[20px] text-[#0F172B mt-[4px]">info@ipakyulibank.uz</p>
+            </div>
+            <div>
+              <p className="text-[14px] leading-[20px] text-[#45556C]">Ishonch telefoni</p>
+              <p className="text-[14px] leading-[20px] text-[#0F172B mt-[4px]">+998 78 140 78 33</p>
+            </div>
+          </div>
+            <div className="mt-6">
+              <p className="text-[14px] leading-[20px] text-[#45556C]">Ijtimoiy tarmoqlar</p>
+              <div className="flex gap-4 mt-8">
+                <a href="https://www.instagram.com/ipakyulibank/" target="_blank">
+                  <img src="/insta.png" alt="" />
+                </a>
+                <a href="https://www.facebook.com/ipakyulibankuz/" target="_blank">
+                  <img src="/facebook.png" alt="" />
+                </a>
+                <a href="https://t.me/ipakyulibankuz" target="_blank">
+                  <img src="/telegram.png" alt="" />
+                </a>
+              </div>
+          </div>
+        </div>
       </body>
     </html>
   );
